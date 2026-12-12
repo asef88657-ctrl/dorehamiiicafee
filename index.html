@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f0e6">
+  <meta name="description" content="کافه گفتگو؛ جایی برای مکث، شنیدن و آشنا شدن. دورهمی‌های گفت‌وگومحور و اتاق مطالعه.">
+  <title>کافه گفتگو | یک فنجان، یک گفت‌وگوی تازه</title>
+  <script src="https://developer.eitaa.com/eitaa-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f0e6;--paper:#fffdf9;--ink:#29251f;--muted:#756e63;--brown:#62452f;--brown2:#896447;--rust:#c87249;--sage:#77836c;--sage-bg:#e8eee2;--line:#e9dfd1;--shadow:0 16px 44px #402c1712;--radius:22px;--font:Vazirmatn,Tahoma,sans-serif;--wrap:min(1120px,calc(100% - 40px))}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.85;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:var(--wrap);margin:auto}.muted{color:var(--muted)}.section{padding:76px 0}.section.alt{background:#f9f5ed}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.eyebrow{color:var(--rust);font-size:12px;font-weight:800;letter-spacing:.2px}.section-head h2{font-size:clamp(27px,4vw,39px);line-height:1.45;margin:8px 0}.section-head p{font-size:14px;color:var(--muted);margin:0}.btn{border:0;border-radius:13px;padding:11px 18px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:14px;transition:.2s transform,.2s background,.2s box-shadow}.btn:hover{transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #c8724966;outline-offset:3px}.btn-primary{color:#fff;background:var(--brown);box-shadow:0 8px 20px #62452f25}.btn-primary:hover{background:#4f3727}.btn-quiet{background:var(--paper);border:1px solid var(--line);color:var(--brown)}.btn-small{padding:8px 13px;font-size:12px}.tag{display:inline-flex;align-items:center;border-radius:99px;padding:5px 11px;background:#f1e9dd;color:#6d5b47;font-size:11px;font-weight:700}.tag.sage{background:var(--sage-bg);color:#56644d}
+    .header{height:76px;position:sticky;top:0;z-index:20;background:#f6f0e6ed;backdrop-filter:blur(12px);border-bottom:1px solid #62452f12}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800}.logo{width:42px;height:42px;border-radius:15px;background:var(--brown);color:white;display:grid;place-items:center;font-size:21px;box-shadow:0 7px 18px #62452f30}.nav-links{display:flex;gap:22px;font-size:13px;color:#5f594f}.nav-links a:hover{color:var(--rust)}.menu{display:none;width:42px;height:42px;border:1px solid var(--line);background:var(--paper);border-radius:12px;color:var(--brown);font-size:20px}
+    .hero{padding:66px 0 72px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.pill{display:inline-flex;align-items:center;gap:8px;background:#eae4d8;color:#655943;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700}.dot{width:8px;height:8px;border-radius:50%;background:#849172}.hero h1{font-size:clamp(39px,5.4vw,64px);line-height:1.32;letter-spacing:-1.4px;margin:17px 0 12px}.hero h1 em{font-style:normal;color:var(--rust)}.hero-copy>p{max-width:530px;color:var(--muted);font-size:16px;margin:0 0 24px}.actions{display:flex;gap:10px;flex-wrap:wrap}.proof{display:flex;align-items:center;gap:11px;margin-top:23px;color:var(--muted);font-size:12px}.avatars{display:flex;direction:ltr}.avatars span{width:31px;height:31px;margin-left:-7px;border:2px solid var(--bg);border-radius:50%;display:grid;place-items:center;background:#dfc5a9}.avatars span:nth-child(2){background:#bdc5ad}.avatars span:nth-child(3){background:#e8b997}.avatars span:nth-child(4){background:#caa9a0}.hero-art{height:390px;position:relative;display:grid;place-items:center}.halo{position:absolute;width:330px;height:330px;border-radius:50%;background:#e7dbc8}.scene{width:min(380px,92%);height:310px;border-radius:30px;position:relative;overflow:hidden;display:grid;place-items:center;background:linear-gradient(145deg,#987251,#483326);box-shadow:0 24px 55px #3d2b1d38}.scene:before,.scene:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%}.scene:after{width:460px;height:460px}.cup{position:relative;z-index:1;margin-top:25px;width:155px;height:125px;border-radius:12px 12px 55px 55px;background:#f8f0e3;display:grid;place-items:center;color:#795d46;font-weight:800;box-shadow:inset -10px -5px #e8dac8,0 18px 30px #24180f66}.cup:before{content:"";position:absolute;left:-29px;top:19px;width:43px;height:48px;border:10px solid #f8f0e3;border-right:0;border-radius:35px 0 0 35px}.coffee{position:absolute;top:-3px;width:118px;height:24px;border-radius:50%;background:#65442f;box-shadow:inset 0 5px #a57b58}.steam{position:absolute;top:40px;display:flex;gap:22px;z-index:2}.steam i{width:12px;height:54px;border-right:3px solid #fff9;border-radius:50%;transform:rotate(13deg);animation:steam 2.8s ease-in-out infinite}.steam i:nth-child(2){height:70px;animation-delay:.5s}.steam i:nth-child(3){height:45px;animation-delay:1s}@keyframes steam{50%{transform:translateY(-8px) rotate(13deg);opacity:.4}}.float{position:absolute;z-index:3;background:var(--paper);border-radius:14px;padding:9px 13px;font-size:12px;font-weight:700;box-shadow:var(--shadow);border:1px solid #eee6da}.float.top{top:38px;right:0}.float.bottom{bottom:35px;left:0}
+    .stats{border-block:1px solid var(--line);background:#faf6ef}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:22px 0;text-align:center}.stats-grid strong{display:block;font-size:17px;color:var(--brown)}.stats-grid span{font-size:11px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--paper);border:1px solid #eee6da;border-radius:var(--radius);padding:23px;box-shadow:var(--shadow)}.feature-icon{width:46px;height:46px;border-radius:15px;background:#f1e8db;display:grid;place-items:center;font-size:23px}.card h3{font-size:17px;margin:12px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0}.events-note{margin:0 auto 18px;max-width:780px;padding:10px 14px;border-radius:12px;background:#fff4dc;color:#70591f;font-size:12px;text-align:center}.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.event-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;box-shadow:var(--shadow)}.event-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.event-card h3{font-size:18px;margin:14px 0 4px}.event-card p{font-size:13px;color:var(--muted);margin:0 0 15px}.event-meta{display:grid;gap:6px;color:#635d53;font-size:12px;margin-bottom:16px}.event-card .btn{margin-top:auto}.event-emoji{font-size:27px}.topic-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.topic{display:flex;gap:13px;align-items:flex-start;padding:19px;background:var(--paper);border:1px solid var(--line);border-radius:18px}.topic .emoji{font-size:23px}.topic h3{font-size:15px;margin:0 0 3px}.topic p{font-size:12px;color:var(--muted);margin:0}.study-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:28px;border-radius:26px;background:#ebe5da;border:1px solid #e1d7c8}.study-box h3{font-size:22px;margin:0 0 6px}.study-box p{font-size:13px;color:var(--muted);margin:0 0 16px}.timer-card{text-align:center;background:var(--paper);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.timer-display{direction:ltr;font-variant-numeric:tabular-nums;font-size:clamp(40px,7vw,55px);font-weight:800;color:var(--brown);line-height:1.3}.timer-caption{font-size:12px;color:var(--muted);margin:5px 0 14px}.timer-buttons{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.faq-list{max-width:780px;margin:auto}.faq-list details{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:0 17px;margin:10px 0}.faq-list summary{list-style:none;cursor:pointer;padding:15px 0;font-size:14px;font-weight:700;display:flex;justify-content:space-between;gap:12px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"＋";color:var(--rust);font-size:18px}.faq-list details[open] summary:after{content:"−"}.faq-list details p{font-size:13px;color:var(--muted);margin:0;padding:0 0 15px}.cta{padding:40px 24px;border-radius:26px;background:var(--brown);color:#fff;text-align:center}.cta h2{font-size:clamp(24px,4vw,35px);margin:0 0 7px}.cta p{color:#e1d4c7;font-size:13px;margin:0 0 17px}.cta .btn{background:#fff;color:var(--brown)}.footer{background:#29251f;color:#f3ece2;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer p{font-size:12px;color:#c1b8ab;margin:5px 0 0}.footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:12px;color:#e1d7c9}.footer-links a:hover{color:#f0a779}.footer .brand{color:#fff}
+    .modal-backdrop{position:fixed;inset:0;z-index:50;background:#211b16b8;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{position:relative;width:min(520px,100%);max-height:92dvh;overflow:auto;background:var(--paper);border-radius:22px;padding:25px;box-shadow:0 20px 70px #0004}.modal h2{font-size:23px;margin:0 0 4px}.modal-intro{font-size:13px;color:var(--muted);margin:0 0 16px}.close{position:absolute;left:13px;top:9px;border:0;background:none;font-size:26px;color:var(--muted)}.field{display:block;margin:12px 0}.field span{display:block;font-size:12px;font-weight:700;margin-bottom:5px}.field input,.field select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;outline:none}.consent{display:flex;align-items:flex-start;gap:9px;font-size:12px;color:#5e584f;margin:13px 0;line-height:1.7}.consent input{width:17px;height:17px;margin-top:3px;accent-color:var(--brown)}.message{display:none;padding:11px 13px;border-radius:12px;margin-top:12px;font-size:12px;line-height:1.7}.message.show{display:block}.message.info{background:#f8eed7;color:#735b20}.message.success{background:#e7efe3;color:#4d6544}.message.error{background:#f8e5df;color:#8f3f2a}.demo-warning{padding:9px 11px;border-radius:10px;background:#fff4dc;color:#70591f;font-size:11px;margin-bottom:13px}
+    @media(max-width:850px){.hero-grid{gap:20px}.hero-art{height:330px}.halo{width:285px;height:285px}.scene{height:275px}.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:680px){:root{--wrap:calc(100% - 30px)}.header{height:67px}.menu{display:block}.nav-links{display:none;position:absolute;top:60px;inset-inline:15px;flex-direction:column;gap:0;padding:10px;background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.nav-links.open{display:flex}.nav-links a{padding:9px}.nav>.btn{display:none}.hero{padding:30px 0 44px}.hero-grid{grid-template-columns:1fr;gap:7px}.hero-art{order:-1;height:270px}.scene{width:270px;height:235px}.halo{width:225px;height:225px}.float.top{top:5px}.float.bottom{bottom:0}.section{padding:52px 0}.cards{grid-template-columns:1fr}.topic-grid,.study-box{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.footer-links{justify-content:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap nav" aria-label="ناوبری اصلی">
+      <a class="brand" href="#home"><span class="logo" aria-hidden="true">☕</span><span>کافه گفتگو</span></a>
+      <button class="menu" id="menuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">دربارهٔ ما</a><a href="#events">دورهمی‌ها</a><a href="#topics">موضوع‌ها</a><a href="#study">اتاق مطالعه</a><a href="#faq">پرسش‌ها</a>
+      </div>
+      <button class="btn btn-primary" data-open-signup>رزرو جای من ←</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="pill"><i class="dot"></i> دورهمی گفت‌وگومحور · فضایی محترمانه</span>
+        <h1>یک فنجان قهوه،<br><em>یک گفت‌وگوی تازه</em></h1>
+        <p>گاهی یک گفت‌وگوی خوب، روز آدم را عوض می‌کند. در کافه گفتگو دور هم جمع می‌شویم تا با خیال راحت حرف بزنیم، گوش کنیم و از نگاه‌های تازه چیز یاد بگیریم.</p>
+        <div class="actions"><button class="btn btn-primary" data-open-signup>برای دورهمی جا بگیر ←</button><a class="btn btn-quiet" href="#about">بیشتر آشنا شو</a></div>
+        <div class="proof"><div class="avatars" aria-hidden="true"><span>🙂</span><span>🌿</span><span>☀️</span><span>☕</span></div><span>جمعی کوچک، گفت‌وگویی بزرگ</span></div>
+      </div>
+      <div class="hero-art" aria-label="تصویرسازی فنجان قهوه"><div class="halo"></div><div class="scene"><div class="steam" aria-hidden="true"><i></i><i></i><i></i></div><div class="cup"><div class="coffee"></div>گفتگو</div></div><div class="float top">💬 جایی برای شنیدن</div><div class="float bottom">☕ مکثی میان شلوغی روز</div></div>
+    </div></section>
+
+    <section class="stats" aria-label="ویژگی‌های کافه گفتگو"><div class="wrap stats-grid"><div><strong>گفت‌وگو، نه سخنرانی</strong><span>همه فرصت حرف‌زدن دارند</span></div><div><strong>موضوع‌های زندگی‌محور</strong><span>از دوستی تا عادت‌های روزمره</span></div><div><strong>حضور با احترام</strong><span>شنیدن بدون قضاوت و اجبار</span></div></div></section>
+
+    <section class="section" id="about"><div class="wrap"><div class="section-head"><span class="eyebrow">قرارمان همین‌جاست</span><h2>نه سخنرانی، نه قضاوت؛ فقط گفت‌وگو</h2><p>کافه گفتگو فضایی برای مکث‌کردن و آشناشدن است؛ قرار نیست متخصص باشی یا جواب همه‌چیز را بدانی. کافی است کنجکاو باشی و به تجربهٔ دیگران احترام بگذاری.</p></div>
+      <div class="cards"><article class="card"><div class="feature-icon" aria-hidden="true">🫶</div><h3>صمیمی و محترمانه</h3><p>با رعایت مرزهای شخصی حرف می‌زنیم، خوب گوش می‌دهیم و کسی را مجبور به صحبت‌کردن نمی‌کنیم.</p></article><article class="card"><div class="feature-icon" aria-hidden="true">🌱</div><h3>موضوعی تازه برای فکرکردن</h3><p>از دوستی و عادت‌ها تا کتاب و انتخاب‌های روزمره؛ بحث‌ها از دل تجربه‌های معمول زندگی می‌آیند.</p></article><article class="card"><div class="feature-icon" aria-hidden="true">☕</div><h3>آشنایی بی‌تکلف</h3><p>در جمعی کوچک با آدم‌های تازه آشنا می‌شویم و گفت‌وگویی را آغاز می‌کنیم که می‌تواند ادامه پیدا کند.</p></article></div>
+    </div></section>
+
+    <section class="section alt" id="events"><div class="wrap"><div class="section-head"><span class="eyebrow">قرار بعدی ما</span><h2>دورهمی‌های پیشِ رو</h2><p>جزئیات واقعی هر برنامه را برگزارکننده باید پیش از انتشار تکمیل کند.</p></div>
+      <div class="events-note">اطلاعات کارت‌های زیر نمونه‌اند و رویداد یا ظرفیت واقعی را نشان نمی‌دهند. پیش از ثبت‌نام، جزئیات را از برگزارکننده تأیید کنید.</div>
+      <div class="event-grid">
+        <article class="event-card"><div class="event-top"><span class="tag sage">نمونه · نیازمند تکمیل</span><span class="event-emoji" aria-hidden="true">🌿</span></div><h3>دوستی و رابطه‌های خوب</h3><p>گفت‌وگویی دربارهٔ مرزهای سالم، دوستی‌های قدیمی و ساختن رابطه‌های تازه.</p><div class="event-meta"><span>🗓 تاریخ: اطلاعات برگزارکننده</span><span>📍 مکان: اطلاعات برگزارکننده</span><span>👥 ظرفیت: اعلام‌نشده</span></div><button class="btn btn-primary btn-small" data-open-signup data-event="دوستی و رابطه‌های خوب">درخواست ثبت‌نام ←</button></article>
+        <article class="event-card"><div class="event-top"><span class="tag sage">نمونه · نیازمند تکمیل</span><span class="event-emoji" aria-hidden="true">📚</span></div><h3>عادت‌هایی که می‌سازیم</h3><p>دربارهٔ تغییرهای کوچک، شروع‌کردن و ادامه‌دادن در روزهای شلوغ حرف می‌زنیم.</p><div class="event-meta"><span>🗓 تاریخ: اطلاعات برگزارکننده</span><span>📍 مکان: اطلاعات برگزارکننده</span><span>👥 ظرفیت: اعلام‌نشده</span></div><button class="btn btn-primary btn-small" data-open-signup data-event="عادت‌هایی که می‌سازیم">درخواست ثبت‌نام ←</button></article>
+        <article class="event-card"><div class="event-top"><span class="tag sage">نمونه · نیازمند تکمیل</span><span class="event-emoji" aria-hidden="true">✨</span></div><h3>تصمیم‌های کوچک، مسیرهای تازه</h3><p>نگاهی دوستانه به انتخاب‌هایی که کم‌کم شکل روزها و مسیرمان را عوض می‌کنند.</p><div class="event-meta"><span>🗓 تاریخ: اطلاعات برگزارکننده</span><span>📍 مکان: اطلاعات برگزارکننده</span><span>👥 ظرفیت: اعلام‌نشده</span></div><button class="btn btn-primary btn-small" data-open-signup data-event="تصمیم‌های کوچک، مسیرهای تازه">درخواست ثبت‌نام ←</button></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="topics"><div class="wrap"><div class="section-head"><span class="eyebrow">هر هفته یک بهانه</span><h2>از کجا شروع به حرف‌زدن کنیم؟</h2><p>موضوع‌ها فقط جرقهٔ گفت‌وگو هستند؛ مسیر بحث را تجربه‌ها و پرسش‌های جمع می‌سازند.</p></div>
+      <div class="topic-grid"><article class="topic"><span class="emoji">🤝</span><div><h3>دوستی و ارتباط</h3><p>چه چیزی باعث می‌شود در یک رابطه احساس امنیت کنیم؟</p></div></article><article class="topic"><span class="emoji">📖</span><div><h3>کتاب و داستان</h3><p>یک کتاب یا داستان چطور نگاه ما را تغییر می‌دهد؟</p></div></article><article class="topic"><span class="emoji">🌱</span><div><h3>عادت‌ها و تغییر</h3><p>چطور تغییرهای کوچک را در زندگی جا می‌دهیم؟</p></div></article><article class="topic"><span class="emoji">🧭</span><div><h3>انتخاب و آینده</h3><p>وقتی چند مسیر پیش رو داریم، از کجا تصمیم می‌گیریم؟</p></div></article></div>
+    </div></section>
+
+    <section class="section alt" id="study"><div class="wrap"><div class="section-head"><span class="eyebrow">اتاق مطالعه</span><h2>یک بازهٔ کوتاه برای تمرکز</h2><p>تایمر سادهٔ زیر فقط روی همین دستگاه کار می‌کند؛ جلسهٔ مطالعه را جایی ذخیره نمی‌کند.</p></div>
+      <div class="study-box"><div><span class="tag">تمرکز به سبک خودت</span><h3>کم شروع کن، ادامه بده</h3><p>یک درس یا کار مشخص انتخاب کن، اعلان‌ها را کنار بگذار و برای چند دقیقه فقط همان کار را انجام بده. بعد از تایمر هم می‌توانی کمی استراحت کنی.</p><p>این تایمر برای همراهی است، نه رقابت؛ لازم نیست مدت مطالعه‌ات را با کسی مقایسه کنی.</p></div><div class="timer-card"><div class="timer-display" id="timerDisplay" aria-live="off">25:00</div><div class="timer-caption" id="timerCaption">جلسهٔ تمرکز · ۲۵ دقیقه</div><div class="timer-buttons"><button class="btn btn-primary btn-small" id="timerStart">شروع</button><button class="btn btn-quiet btn-small" id="timerPause" disabled>مکث</button><button class="btn btn-quiet btn-small" id="timerReset">بازنشانی</button></div></div></div>
+    </div></section>
+
+    <section class="section" id="faq"><div class="wrap"><div class="section-head"><span class="eyebrow">پرسش‌های پرتکرار</span><h2>قبل از اینکه بیایی</h2></div><div class="faq-list">
+      <details><summary>برای شرکت باید حتماً حرف بزنم؟</summary><p>نه. می‌توانی بیشتر شنونده باشی و هر وقت راحت بودی در گفت‌وگو شرکت کنی. هیچ‌کس نباید برای صحبت‌کردن تحت فشار قرار بگیرد.</p></details>
+      <details><summary>مکان و زمان برنامه‌ها کجاست؟</summary><p>زمان و مکان هر برنامه باید در اطلاعیهٔ همان رویداد توسط برگزارکننده اعلام شود. کارت‌های این صفحه فعلاً نمونه‌اند و جزئیات واقعی ندارند.</p></details>
+      <details><summary>ثبت‌نام این صفحه اطلاعاتم را ذخیره می‌کند؟</summary><p>فقط در صورتی که برگزارکننده یک API معتبر را در تنظیمات فایل وصل کرده باشد. در حالت پیش‌فرض نمایشی، اطلاعات فرم به جایی فرستاده یا ذخیره نمی‌شود.</p></details>
+      <details><summary>اگر برنامه ظرفیت محدود داشته باشد چه کنم؟</summary><p>پیش از مراجعه، ظرفیت و وضعیت درخواستت را از برگزارکننده تأیید کن. ارسال فرم به‌تنهایی به معنی قطعی‌شدن حضور نیست.</p></details>
+    </div></div></section>
+
+    <section class="section" style="padding-top:0"><div class="wrap"><div class="cta"><h2>برای یک گفت‌وگوی تازه آماده‌ای؟</h2><p>درخواستت را بفرست؛ برگزارکننده پس از فعال‌کردن راه ارتباطی می‌تواند جزئیات را پیگیری کند.</p><button class="btn" data-open-signup>درخواست ثبت‌نام ←</button></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="#home"><span class="logo">☕</span><span>کافه گفتگو</span></a><p>یک فنجان، یک گفت‌وگوی تازه.</p><p>راه ارتباطی برگزارکننده را پیش از انتشار این صفحه اضافه کنید.</p></div><div class="footer-links"><a href="#about">دربارهٔ ما</a><a href="#events">دورهمی‌ها</a><a href="#faq">پرسش‌ها</a><a href="#home">بازگشت به بالا ↑</a></div></div></footer>
+
+  <div class="modal-backdrop" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal"><button class="close" id="closeModal" type="button" aria-label="بستن پنجره">×</button><h2 id="modalTitle">درخواست ثبت‌نام</h2><p class="modal-intro">این فرم در حالت نمایشی است؛ ارسال و پیگیری واقعی نیاز به سرویس پشتیبان دارد.</p>
+      <div class="demo-warning" id="demoWarning">حالت نمایشی فعال است: تا وقتی API تنظیم نشده، فرم هیچ اطلاعاتی را ذخیره یا ارسال نمی‌کند.</div>
+      <form id="signupForm">
+        <label class="field"><span>نام یا نام مستعار</span><input name="name" maxlength="60" autocomplete="name" required placeholder="مثلاً نازنین"></label>
+        <label class="field"><span>دورهمی موردنظر</span><select name="event" id="eventSelect" required><option value="">انتخاب کن…</option><option>دوستی و رابطه‌های خوب</option><option>عادت‌هایی که می‌سازیم</option><option>تصمیم‌های کوچک، مسیرهای تازه</option><option>هنوز مطمئن نیستم</option></select></label>
+        <label class="consent"><input type="checkbox" name="consent" required><span>موافقم اطلاعات واردشده فقط برای پیگیری همین درخواست استفاده شود. اطلاعات حساس وارد نمی‌کنم.</span></label>
+        <button class="btn btn-primary" type="submit" style="width:100%">ارسال درخواست</button>
+        <div class="message" id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // اتصال اختیاری: آدرس Web App/API سازگار را در این مقدار بگذار؛ برای مثال endpoint منتشرشده که JSON می‌پذیرد.
+    // API باید POST با بدنهٔ JSON را بپذیرد و در سمت سرور داده را اعتبارسنجی کند. کلید محرمانه را در این فایل قرار نده.
+    const API_URL = "";
+
+    const modal = document.getElementById('signupModal');
+    const form = document.getElementById('signupForm');
+    const message = document.getElementById('formMessage');
+    const eventSelect = document.getElementById('eventSelect');
+    const demoWarning = document.getElementById('demoWarning');
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    // SDK is optional in ordinary browsers. Never treat client-side user data as authentication.
+    const webApp = window.Eitaa && window.Eitaa.WebApp;
+    const sectionIds = new Set(['about', 'events', 'topics', 'study', 'faq']);
+    function updateBackButton() {
+      if (!webApp || !webApp.BackButton) return;
+      const section = location.hash.slice(1);
+      if (modal.classList.contains('open') || sectionIds.has(section)) webApp.BackButton.show();
+      else webApp.BackButton.hide();
+    }
+    if (webApp) {
+      try {
+        if (webApp.BackButton) webApp.BackButton.onClick(() => {
+          if (modal.classList.contains('open')) closeModal();
+          else if (sectionIds.has(location.hash.slice(1))) location.hash = 'home';
+        });
+        updateBackButton();
+        if (typeof webApp.ready === 'function') webApp.ready();
+        if (typeof webApp.expand === 'function') webApp.expand();
+      } catch (error) { console.warn('Eitaa SDK initialization:', error); }
+    }
+    window.addEventListener('hashchange', updateBackButton);
+
+    function openModal(eventName) {
+      if (eventName) eventSelect.value = eventName;
+      modal.classList.add('open');
+      updateBackButton();
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      message.className = 'message';
+      message.textContent = '';
+      setTimeout(() => form.elements.name.focus(), 30);
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      updateBackButton();
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.querySelectorAll('[data-open-signup]').forEach(button => {
+      button.addEventListener('click', () => openModal(button.dataset.event || ''));
+    });
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+    menuBtn.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(opened));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    if (API_URL.trim()) demoWarning.textContent = 'فرم برای ارسال به سرویس تنظیم‌شده آماده است. ارسال موفق به پاسخ درست API و تنظیمات سمت سرور بستگی دارد.';
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const data = Object.fromEntries(new FormData(form).entries());
+      data.consent = form.elements.consent.checked;
+      data.submittedAt = new Date().toISOString();
+      if (!API_URL.trim()) {
+        message.className = 'message info show';
+        message.textContent = 'این فرم هنوز به سرویس ذخیره‌سازی وصل نیست؛ بنابراین درخواست ارسال یا ذخیره نشد. برای فعال‌سازی، API_URL را در کد تنظیم کن.';
+        return;
+      }
+      const submitButton = form.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      submitButton.textContent = 'در حال ارسال…';
+      try {
+        const response = await fetch(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        if (!response.ok) throw new Error('درخواست با خطا روبه‌رو شد.');
+        message.className = 'message success show';
+        message.textContent = 'درخواست به سرویس ارسال شد. این پیام به‌تنهایی تأیید قطعی حضور نیست؛ منتظر پیگیری برگزارکننده بمان.';
+        form.reset();
+      } catch (error) {
+        message.className = 'message error show';
+        message.textContent = 'ارسال انجام نشد. اتصال اینترنت، آدرس API و تنظیمات دسترسی سرویس را بررسی کن.';
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = 'ارسال درخواست';
+      }
+    });
+
+    // تایمر تمرکز محلی؛ هیچ داده‌ای از جلسه ذخیره یا ارسال نمی‌شود.
+    const display = document.getElementById('timerDisplay');
+    const startBtn = document.getElementById('timerStart');
+    const pauseBtn = document.getElementById('timerPause');
+    const resetBtn = document.getElementById('timerReset');
+    const caption = document.getElementById('timerCaption');
+    const initialSeconds = 25 * 60;
+    let remaining = initialSeconds;
+    let timerId = null;
+    let deadline = 0;
+    function drawTimer() {
+      const minutes = Math.floor(remaining / 60);
+      const seconds = remaining % 60;
+      display.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+      document.title = timerId ? `${display.textContent} · کافه گفتگو` : 'کافه گفتگو | یک فنجان، یک گفت‌وگوی تازه';
+    }
+    function stopTimer() {
+      if (timerId) remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      clearInterval(timerId); timerId = null;
+      startBtn.disabled = false; pauseBtn.disabled = true;
+      caption.textContent = remaining === 0 ? 'آفرین؛ جلسهٔ تمرکز تمام شد.' : 'جلسهٔ تمرکز · ۲۵ دقیقه';
+      drawTimer();
+    }
+    startBtn.addEventListener('click', () => {
+      if (timerId || remaining <= 0) return;
+      deadline = Date.now() + remaining * 1000;
+      timerId = setInterval(() => {
+        remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+        if (remaining <= 0) { remaining = 0; stopTimer(); }
+        else drawTimer();
+      }, 1000);
+      startBtn.disabled = true; pauseBtn.disabled = false;
+      caption.textContent = 'در حال تمرکز…';
+    });
+    pauseBtn.addEventListener('click', stopTimer);
+    resetBtn.addEventListener('click', () => {
+      clearInterval(timerId); timerId = null; remaining = initialSeconds;
+      startBtn.disabled = false; pauseBtn.disabled = true;
+      caption.textContent = 'جلسهٔ تمرکز · ۲۵ دقیقه'; drawTimer();
+    });
+    drawTimer();
+  </script>
+</body>
+</html>
